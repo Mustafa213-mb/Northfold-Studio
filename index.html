@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Northfold Studio</title>
+<link rel="icon" type="image/png" href="assets/images/Northfold.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="loader" id="loader" aria-hidden="true">
+  <p class="loader-count"><span id="count">0</span>%</p>
+  <p class="loader-word">Northfold</p>
+</div>
+
+<div class="page-curtain" id="page-curtain" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"><span id="cursor-label"></span></div>
+<div class="preview" id="preview" aria-hidden="true">
+  <img class="preview-image is-active" alt="">
+  <img class="preview-image" alt="">
+</div>
+
+<header class="nav">
+  <a href="#top" class="logo">Northfold</a>
+  <button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="primary-navigation" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+  <nav id="primary-navigation" aria-label="Primary navigation">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <h1 class="hero-parallax">
+      <span class="line"><span>We design and build</span></span>
+      <span class="line"><span><em>websites</em> people</span></span>
+      <span class="line"><span>remember.</span></span>
+    </h1>
+    <p class="hero-sub">An independent studio working with brands, galleries and start-ups since 2017.</p>
+  </section>
+
+  <section class="work" id="work">
+    <h2 class="section-title reveal-mask"><span>Selected work</span></h2>
+    <ul class="projects">
+      <li class="project" data-img="assets/images/project-1.jpg" data-label="View">
+        <a href="#contact">
+          <span class="p-name">Alder &amp; Oak</span><span class="p-meta">E-commerce, 2025</span>
+          <img class="project-inline-image" src="assets/images/project-1.jpg" width="1200" height="1500" loading="lazy" decoding="async" alt="Warm-toned interior of a contemporary homewares shop">
+        </a>
+      </li>
+      <li class="project" data-img="assets/images/project-2.jpg" data-label="View">
+        <a href="#contact">
+          <span class="p-name">Tidewater Gallery</span><span class="p-meta">Art direction, 2025</span>
+          <img class="project-inline-image" src="assets/images/project-2.jpg" width="1200" height="1500" loading="lazy" decoding="async" alt="Colorful abstract artwork displayed in a gallery">
+        </a>
+      </li>
+      <li class="project" data-img="assets/images/project-3.jpg" data-label="View">
+        <a href="#contact">
+          <span class="p-name">Fieldnote</span><span class="p-meta">Web app, 2024</span>
+          <img class="project-inline-image" src="assets/images/project-3.jpg" width="1200" height="1500" loading="lazy" decoding="async" alt="Green mountain landscape beneath a wide open sky">
+        </a>
+      </li>
+      <li class="project" data-img="assets/images/project-4.jpg" data-label="View">
+        <a href="#contact">
+          <span class="p-name">Marlow Coffee</span><span class="p-meta">Brand site, 2024</span>
+          <img class="project-inline-image" src="assets/images/project-4.jpg" width="1200" height="1500" loading="lazy" decoding="async" alt="Barista preparing coffee in a neighborhood cafe">
+        </a>
+      </li>
+      <li class="project" data-img="assets/images/project-5.jpg" data-label="View">
+        <a href="#contact">
+          <span class="p-name">Parallel Dance</span><span class="p-meta">Campaign, 2023</span>
+          <img class="project-inline-image" src="assets/images/project-5.jpg" width="1200" height="1500" loading="lazy" decoding="async" alt="Contemporary dancer moving across a stage">
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <section class="gallery" aria-label="Studio imagery">
+    <div class="gallery-track">
+      <figure class="gallery-item gallery-item-wide">
+        <img src="assets/images/gallery-1.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="Sunlit creative studio with a long shared worktable">
+      </figure>
+      <figure class="gallery-item">
+        <img src="assets/images/gallery-2.jpg" width="1200" height="1500" loading="lazy" decoding="async" alt="Sculptural modern architecture framed against the sky">
+      </figure>
+      <figure class="gallery-item gallery-item-wide">
+        <img src="assets/images/gallery-3.jpg" width="1600" height="1000" loading="lazy" decoding="async" alt="Mountain lake surrounded by a quiet green landscape">
+      </figure>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <p class="about-text reveal-mask">We are a small team of designers and developers. We keep projects few, talk to you directly, and ship pages that load fast and feel good to use.</p>
+    <div class="marquee" aria-hidden="true">
+      <div class="track"><span>Strategy</span><span>Design</span><span>Development</span><span>Motion</span><span>Strategy</span><span>Design</span><span>Development</span><span>Motion</span></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="contact">
+  <p class="footer-lead reveal-mask">Have a project in mind?</p>
+  <a class="mail reveal-mask" href="mailto:hello@northfold.example">hello@northfold.example</a>
+  <p class="small reveal-mask">&copy; 2026 Northfold Studio</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
